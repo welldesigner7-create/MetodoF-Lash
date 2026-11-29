@@ -1,0 +1,10 @@
+# versões antigas / backups locais
+_versoes/
+# imagens que não são usadas na página
+assets/criadora.webp
+assets/criadora-2.webp
+assets/hero-bg.webp
+# sistema
+Thumbs.db
+desktop.ini
+.DS_Store
