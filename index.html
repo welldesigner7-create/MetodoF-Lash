@@ -151,6 +151,10 @@ section{position:relative;overflow:hidden}
 .notif time{align-self:flex-start;margin-left:4px;font-size:.62rem;color:#c9a990;white-space:nowrap}
 
 .notifs-m{display:none}
+/* telas grandes (>=1500px): textos da hero um pouco mais pra esquerda */
+@media (min-width:1500px){
+  .hero-top,.hero-bottom{margin-left:calc(-1 * min((100vw - 1200px) / 5, 140px))}
+}
 .h1 .hd{display:block}.h1 .hm{display:none}
 /* marquee */
 .mq-wrap{position:relative;z-index:5;overflow:hidden;padding:14px 0;margin-top:-24px}
@@ -314,7 +318,8 @@ section{position:relative;overflow:hidden}
 .pay svg{width:15px;height:15px;color:var(--rose)}
 
 /* ================= GARANTIA ================= */
-.guarantee{padding:120px 0;background:radial-gradient(50% 60% at 50% 30%,rgba(201,122,75,.18),transparent 70%)}
+.guarantee{padding:120px 0;background:none}
+#oferta .glow-orb{display:none}
 .g-grid{display:grid;grid-template-columns:auto 1fr;gap:70px;align-items:center;max-width:1000px;margin:0 auto}
 .seal{position:relative;width:340px;height:340px}
 .seal-orb{position:absolute;left:18%;top:14%;width:62%;height:62%;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(240,160,108,.7),rgba(201,110,58,.35) 45%,transparent 72%);filter:blur(8px);animation:floatA 10s ease-in-out infinite}
@@ -327,6 +332,7 @@ section{position:relative;overflow:hidden}
 .glass2 .g-ring text{font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:4px;fill:#fbe3d1;dominant-baseline:central}
 .glass2::after{content:"";position:absolute;inset:12%;border-radius:50%;border:1px solid rgba(255,232,214,.2);pointer-events:none}
 .seal::before{content:"";position:absolute;right:-30%;top:-30%;width:80%;height:80%;border-radius:50%;background:radial-gradient(closest-side,rgba(201,110,58,.35),transparent);filter:blur(20px);pointer-events:none}
+@media (min-width:981px){.seal::before{right:-75%;top:-18%;width:160%;height:136%;background:radial-gradient(closest-side,rgba(201,110,58,.3),rgba(201,110,58,.15) 40%,rgba(201,110,58,.05) 70%,transparent);filter:blur(50px)}}
 .glass2 .g7svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 6px 18px rgba(120,50,20,.4))}
 .glass2 .g7svg text{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500}
 .seal .txt{position:absolute;inset:0;animation:spin 30s linear infinite}
